@@ -1,0 +1,12 @@
+spring:
+  main:
+    web-application-type: none
+  application:
+    name: task-scheduler
+
+logging:
+  level:
+    root: INFO
+    com.example.taskscheduler: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
